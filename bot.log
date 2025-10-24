@@ -1,0 +1,34 @@
+2025-10-24 08:44:37,941 ERROR Live mode requested but BINANCE_API_KEY, BINANCE_API_SECRET, or BINANCE_BASE_URL not set.
+2025-10-24 08:48:00,883 INFO Request to place market order: MarketOrder(symbol='BTCUSDT', side='BUY', quantity=0.001, reduce_only=False)
+2025-10-24 08:48:00,886 INFO Dry-run: simulated response: {'orderId': 101000, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'executedQty': 0.001}
+2025-10-24 08:48:00,886 INFO Order flow complete: BTCUSDT BUY 0.001
+2025-10-24 08:48:10,041 INFO Request to place limit order: LimitOrder(symbol='BTCUSDT', side='SELL', quantity=0.001, price=34000.0, time_in_force='GTC', reduce_only=False)
+2025-10-24 08:48:10,042 INFO Dry-run: simulated response: {'orderId': 201000, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'SELL', 'price': 34000.0, 'executedQty': 0.001, 'timeInForce': 'GTC'}
+2025-10-24 08:48:10,043 INFO Order flow complete: BTCUSDT SELL 0.001 @ 34000.0
+2025-10-24 08:49:27,711 INFO Request to place market order: MarketOrder(symbol='BTCUSDT', side='BUY', quantity=0.001, reduce_only=False)
+2025-10-24 08:49:27,712 INFO Dry-run: simulated response: {'orderId': 101000, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'executedQty': 0.001}
+2025-10-24 08:49:27,712 INFO Order flow complete: BTCUSDT BUY 0.001
+2025-10-24 08:54:25,269 INFO Request to place market order: MarketOrder(symbol='BTCUSDT', side='BUY', quantity=0.001, reduce_only=False)
+2025-10-24 08:54:25,269 INFO Live mode requested - but live placement is not implemented in this demo.
+2025-10-24 08:54:25,270 ERROR Error processing order: Live order placement not implemented in this demo. Use --dry-run or implement API call.
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Desktop\project-roots\src\market_orders.py", line 101, in main
+    response = place_market_order(order, dry_run=args.dry_run, api_key=api_key, api_secret=api_secret, base_url=base_url)
+  File "C:\Users\ADMIN\Desktop\project-roots\src\market_orders.py", line 68, in place_market_order
+    raise NotImplementedError("Live order placement not implemented in this demo. Use --dry-run or implement API call.")
+NotImplementedError: Live order placement not implemented in this demo. Use --dry-run or implement API call.
+2025-10-24 08:54:25,350 INFO Request to place limit order: LimitOrder(symbol='BTCUSDT', side='SELL', quantity=0.001, price=34000.0, time_in_force='GTC', reduce_only=False)
+2025-10-24 08:54:25,351 INFO Live mode requested - but live placement is not implemented in this demo.
+2025-10-24 08:54:25,351 ERROR Error processing limit order: Live limit order placement not implemented. Use --dry-run or implement API call.
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\Desktop\project-roots\src\limit_orders.py", line 133, in main
+    response = place_limit_order(order, dry_run=args.dry_run, api_key=api_key, api_secret=api_secret, base_url=base_url)
+  File "C:\Users\ADMIN\Desktop\project-roots\src\limit_orders.py", line 97, in place_limit_order
+    raise NotImplementedError("Live limit order placement not implemented. Use --dry-run or implement API call.")
+NotImplementedError: Live limit order placement not implemented. Use --dry-run or implement API call.
+2025-10-24 08:55:21,491 INFO Request to place market order: MarketOrder(symbol='BTCUSDT', side='BUY', quantity=0.001, reduce_only=False)
+2025-10-24 08:55:21,491 INFO Dry-run: simulated response: {'orderId': 101000, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'executedQty': 0.001}
+2025-10-24 08:55:21,492 INFO Order flow complete: BTCUSDT BUY 0.001
+2025-10-24 08:55:21,583 INFO Request to place limit order: LimitOrder(symbol='BTCUSDT', side='SELL', quantity=0.001, price=34000.0, time_in_force='GTC', reduce_only=False)
+2025-10-24 08:55:21,583 INFO Dry-run: simulated response: {'orderId': 201000, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'SELL', 'price': 34000.0, 'executedQty': 0.001, 'timeInForce': 'GTC'}
+2025-10-24 08:55:21,583 INFO Order flow complete: BTCUSDT SELL 0.001 @ 34000.0
